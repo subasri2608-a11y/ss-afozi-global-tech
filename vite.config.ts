@@ -7,7 +7,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/ss-afozi-global-tech/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
