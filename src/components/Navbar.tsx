@@ -5,7 +5,7 @@ import { NavbarLogo } from './BrandMarks';
 const NAV_LINKS = [
   { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
-  { label: 'Pricing', href: '#pricing' },
+  { label: 'Packages', href: '#packages' },
   { label: 'Academy', href: '#academy' },
 ];
 

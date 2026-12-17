@@ -4,7 +4,7 @@ import { NavbarLogo } from './BrandMarks';
 const FOOTER_LINKS = [
   { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
-  { label: 'Pricing', href: '#pricing' },
+  { label: 'Packages', href: '#packages' },
   { label: 'Academy', href: '#academy' },
   { label: 'Contact', href: '#contact' },
 ];

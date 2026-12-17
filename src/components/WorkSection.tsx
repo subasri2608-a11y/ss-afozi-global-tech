@@ -18,7 +18,7 @@ const CONCEPT_PROJECTS: ConceptProject[] = [
     title: 'Textile store',
     category: 'Retail & Apparel',
     summary:
-      'A mobile-friendly digital showroom showcasing silk sarees, festive collections, and menswear with instant WhatsApp price inquiry.',
+      'A mobile-friendly digital showroom showcasing silk sarees, festive collections, and menswear with instant WhatsApp product inquiry.',
     features: [
       'Category showcase for silk, cotton, and festive wear',
       '1-tap WhatsApp order and fabric availability check',
