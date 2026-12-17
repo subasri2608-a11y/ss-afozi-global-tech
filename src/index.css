@@ -1,22 +1,19 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-navy-primary: #061638;
-  --color-navy-heading: #101b35;
-  --color-gold-accent: #e8b52f;
-  --color-gold-deep: #9a720e;
-  --color-body-grey: #444444;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-primary: #0a1233;
+  --color-gold-accent: #f2b705;
+  --color-canvas-light: #f7f8fb;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 88px;
+    scroll-padding-top: 84px;
     font-family: var(--font-sans);
-    background-color: #ffffff;
-    color: #444444;
   }
 
   h1,
